@@ -1,0 +1,19 @@
+Experiment,Category,Model,Accuracy (%),Energy (kWh),CO2 (g),Train Time (s)
+ViT-B/16_Baseline,Baseline,ViT-B/16,95.8,0.05872594,20.51,1911.34
+EfficientNet-B3_Quantised,Quantisation,EfficientNet-B3,95.5,2.21e-06,0.0,0.0833
+EfficientNet-B3_Baseline,Baseline,EfficientNet-B3,95.3,0.01680016,5.87,550.65
+ViT-B/16_Pruned,Pruning,ViT-B/16,94.9,0.02768868,7.41,834.91
+ResNet50_Baseline,Baseline,ResNet50,94.8,0.0185478,6.48,613.03
+KD_EffNet-B3_to_EffNet-B0,Knowledge Distillation,EffNet-B0 (from B3),94.1,0.01265809,3.39,382.53
+ResNet50_Pruned,Pruning,ResNet50,93.6,0.00941951,2.52,284.45
+MobileViT-S,Lightweight,MobileViT-S,93.6,0.01474059,2.05,449.18
+ResNet50_Quantised,Quantisation,ResNet50,93.1,2.5e-06,0.0,0.0901
+ViT-B/16_Quantised,Quantisation,ViT-B/16,92.2,2.95e-05,0.01,1.1383
+MobileNetV3-Small,Lightweight,MobileNetV3-Small,90.0,0.00441772,0.61,147.94
+KD_ResNet50_to_ResNet18,Knowledge Distillation,ResNet18 (from R50),88.9,0.01080677,2.89,329.39
+EfficientNet-Lite0,Lightweight,EfficientNet-Lite0,88.4,0.0079628,1.1,243.66
+EfficientNet-B3_Pruned,Pruning,EfficientNet-B3,81.8,0.00867992,2.32,261.57
+KD_ViT-B16_to_ViT-Small,Knowledge Distillation,ViT-Small (from B16),52.7,0.03433975,9.19,1033.21
+ResNet50_5_epochs,Baseline (5 epochs),ResNet50,93.8,0.00970881,1.35,294.44
+EfficientNet-B3_5_epochs,Baseline (5 epochs),EfficientNet-B3,94.8,0.00888667,1.23,269.72
+ViT-B/16_5_epochs,Baseline (5 epochs),ViT-B/16,96.8,0.03021315,4.19,915.38

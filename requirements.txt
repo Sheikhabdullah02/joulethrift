@@ -1,0 +1,6 @@
+codecarbon==2.3.4
+matplotlib
+pandas
+timm
+torch
+torchvision
