@@ -1,4 +1,4 @@
-# Joulethrift
+# Joulethrift: the energy cost of deep learning
 
 How much electricity does it take to teach a computer to recognise pictures, and how much accuracy do you lose by using less? Six image models were trained the same way on the same graphics card (Tesla T4) while [CodeCarbon](https://codecarbon.io) estimated the energy used.
 
